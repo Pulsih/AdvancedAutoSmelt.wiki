@@ -5,7 +5,8 @@ The plugin config is pretty much self explanatory, so there is not much to write
 
 ***
 
-# ![image](https://github.com/user-attachments/assets/8c372fa5-4383-4446-a139-8a5840ce0928)
+# Permissions
+![image](https://github.com/user-attachments/assets/8c372fa5-4383-4446-a139-8a5840ce0928)
 Permission | Description
 ------------- | -------------
 advancedautosmelt.admin | Access to the `/advancedautosmelt` cmd.
